@@ -1,8 +1,36 @@
 # 傅瑞乾 Reco Fu
 
-ARCHITECT / ROOT CAUSE ANALYST / AUTOMATION WARRIOR / 40Y INTEGRITY  
+# The Reality Compiler
+> Problems are temporary. Measurement persists.
 
-> SYSTEM ARTIFACT: 40Y_RECO_FU  
+I don't build systems. I build the conditions under which systems become provably correct.
+我不建造系統；我建造讓系統能被證明正確的條件。
+
+## The Invariant
+Every project since 1984 follows exactly this transformation:
+**Convert ambiguity into evidence.**
+把不確定，收斂成證據。
+
+## Proof of Judgment (PoJ)
+| Domain | Missing | Constructed |
+| :--- | :--- | :--- |
+| **Network** | Timing | Instrument |
+| **Trading** | Evidence | Replay |
+| **AI** | Evaluation | Harness |
+| **Legal** | Facts | Graph |
+| **Medical** | Decisions | Timeline |
+
+## The Pipeline
+Observe → Instrument → Measure → Falsify → Automate → Delegate
+觀察 → 建制儀器 → 量測 → 證偽 → 自動化 → 委託執行
+
+## Appendix: 40 Years of Execution (1975–2026)
+- **1975**: Teardown. Hardware to observable components.
+- **1984**: FidoNet. Zero-infrastructure to sync protocol.
+- **2012-2020**: Unattended Trading. Market chaos to pre-declared circuit breakers. Survived 97% drawdown stress-test via logic reproducibility.
+- **2016-2018**: LF Corp NIC. Random failure to driver-timing conflict measurement.
+- **2023-2026**: Zero-Lawyer Proxy. Legal ambiguity to systematic evidence graphs across 5 proceedings.
+- **2024-2026**: AI Infra (`gguf_optimizer.py`). Subjective model selection to binary search + CDS scoring + decoy resolution.
 
 ---
 
