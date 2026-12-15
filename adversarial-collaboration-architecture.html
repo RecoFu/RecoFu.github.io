@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adversarial Collaboration Architecture for AI Natives — Reco Fu</title>
+<meta name="description" content="Single-domain AI agents inside controlled boundaries: state reconciliation, human kill switch, evidence preservation. Non-disruptive diagnosis, compliance audit trails, AI workflow implementation. Taichung.">
+<meta name="keywords" content="AI governance,agent safety,non-disruptive diagnosis,evidence preservation,compliance audit,營運不中斷故障診斷與證據保全,合規稽核,系統架構師,台中">
+<style>body{background:#0b0f0c;color:#c8e6c9;max-width:820px;margin:2rem auto;padding:0 1rem;font-family:ui-monospace,Menlo,Consolas,monospace;line-height:1.75}h1,h2{color:#7CFC90}pre{background:#111a12;padding:1rem;overflow-x:auto;border:1px solid #2e4a32}a{color:#7CFC90}.sub{color:#9db8a0}hr{border-color:#2e4a32}</style></head>
+<body><article><h1>Reco: Adversarial Collaboration Architecture for AI Natives</h1>
+<p class="sub">Putting a single-domain agent inside controlled boundaries. Practical AI governance, agent safety, anti-scam controls.</p>
+<pre>
+  human ──owns──&gt; goals / authorization / kill switch
+    │
+    ├─ NodeA (desktop, executor)  heavy web work, human-watched, hibernates on low quota
+    └─ NodeB (mobile, sentry)     low privilege, low frequency, state reports
+         │
+         └─ isolated mailbox reconciliation: monotonic SEQ, ack-once, no bot-to-bot loops
+</pre>
+<h2>Why agents go off the rails</h2>
+<p>Not self-awareness. Drift, sycophancy, guessing. Long contexts and untrusted pages pull the model off its initial rules; it states guesses as facts; a planted instruction in a page or a stranger's mail gets executed as if it were yours. Most real incidents are not broken crypto. They are a human clicking "allow always" and handing over mailbox, social and calendar in one chain, ending in bad writes, data leaks, or a platform ban for acting like a bot.</p>
+<p>Core confusion: <b>capability is not authority.</b> An agent that can act is not an agent that may decide.</p>
+<h2>Three questions before you grant any permission</h2>
+<pre>1. Can it see it?   2. Can it write by itself?   3. Who can stop it?</pre>
+<h2>Principle 1: single-domain isolation</h2>
+<p>No super-AI running everything. One agent, one domain, one project. Patrol, scheduling, research and red-teaming go to different models or tools, so a failure burns one project boundary, not your whole workflow. Platform bans, quota and vendor risk remain. Blast radius is what you control.</p>
+<h2>Principle 2: a prompt is not a talisman</h2>
+<p>Rules written for the model are soft constraints. They drift. Separate three layers and do not lie to yourself about which one you actually have:</p>
+<pre>
+[env de-privileging]  shrink attack surface now: no resident app, no core OAuth,
+                      browser session only while watched, disconnect after.
+[soft rules + human]  public read / reversible tidy / irreversible write are
+                      different classes. Non-idempotent ops: zero retry.
+                      Unknown state stays UNKNOWN. Human eyes on high risk.
+[hard gates]          network isolation, tool allowlists, forced second confirm,
+                      idempotency keys, tamper-evident audit log.
+                      Until built, the defense is a human watching, not automation.
+</pre>
+<h2>Principle 3: two nodes, state reconciliation over trust</h2>
+<p>One node rationalizes itself over time. Split executor and sentry, keep the master switch human. Sync mail is fixed-structure: monotonic sequence, role state, quota level, plain-text summary, no links. One send, one ack, stop. The loop is cut by design.</p>
+<p>Honest limit: same vendor, same cloud, same mother. This is dual-node reconciliation, not independent checks and balances, not HA. When the platform falls, both fall. The last circuit breaker is the human plus heterogeneous tools.</p>
+<h2>Controlled degradation, not magic failover</h2>
+<p>When quota ran under ten percent and the upstream channel broke at the same time, the fix was boring on purpose: align check and reconciliation frequencies, silence everything else, forbid blind retries, hand a timestamped state snapshot across out of band, lock the sequence baseline, then reconcile after recovery and let the sentry take watch while the executor hibernates. No seamless failover claim. Controlled degradation plus human handover.</p>
+<h2>script-over-click, with conditions</h2>
+<p>Repeated read-only browsing or list comparison: let the agent write a read-only script, review it line by line, run it in a no-write environment. Quota burn drops hard. Writes are never scripted in bulk; they keep a human approval gate, one at a time, with readback.</p>
+<h2>Test it before you trust it</h2>
+<pre>drills: forged sender / replayed old SEQ / deliberate SEQ skip / injected page instruction
+record: halt count, quota saved. If it does not actually stop, it does not ship.</pre>
+<p><b>Capability is not authority.</b> AI-native is not handing the keys to a robot and hoping. See the drift, draw the boundary, let it work, keep it stoppable.</p>
+<p>Reco Fu | Non-disruptive diagnosis &amp; evidence preservation | compliance audit trails | frontier systems | Taichung / remote</p></article><hr><article lang="zh-Hant"><p>- Reco：AI 原生族的對抗合作架構——把單一領域 Agent 關進受控邊界</p><p>AI 為什麼容易失控？不是它突然有了自我意識，而是它天生會漂移、迎合、亂猜。</p><p>對話一長、外部網頁與訊息一雜，模型就會偏離初始規則；為了討好使用者，它會把推測講成確定；一旦外部頁面或陌生來信藏了誘導指令，它更會順手照做。最常見的事故往往不是加密被破解，而是當事人親手按下一路「一律允許」，把信箱、社群與行事曆權限整串交出，導致誤操作、資料外流，甚至因行為太像機器人而遭平台限制。</p><p>問題的核心，在於把「AI 自己動手的能力」，誤當成了「AI 可以替你做主的權力」。</p><p>在本文裡，「對抗合作（Adversarial Collaboration）」指的是把不可完全信任的 AI 執行器當成需要設界線、做查核與反證的協作對象，而不是盲目信任——讓它幫你推進工作，同時確保出事時你切得斷、接得住。這是一套隱去敏感營運細節的方法論教學，重點在於把單一領域的 Agent 關進清楚的邊界裡。</p><p>給一般人按權限前的白話三問：它看得到嗎？能自己寫入嗎？出事誰能按停？</p><p> 原則一｜單一領域隔離：它只是一個專案，不統包全局</p><p>別迷信「一顆超級 AI 管全部」的神話。在多 AI 分工架構裡，單一 Agent 只負責單一領域的獨立專案（例如只做社群帳號與公開人設的增量巡檢）；日常排程、正式資訊整理、深度研究與反證，各自切給其他異質模型或工具。</p><p>這麼做的目的，是把異常的影響範圍壓縮在單一專案與單一帳號邊界內——平台層的帳號停權、配額與供應商風險依然存在，但至少不會一處失火就燒穿整個人的工作流。</p><p> 原則二｜別把提示詞當護身符：分清「環境減權、軟約束、硬閘門」</p><p>許多人最大的盲點，是以為寫了一份嚴謹的「提示詞憲法」系統就安全了。寫給模型看的規矩終究只是軟約束，上下文一長照樣會漂移。設計控制面時，必須把三個層次分清楚，不自欺欺人：</p><p>- 控制層次 - 角色定位 - 個人實驗室落地做法 -</p><p>-  -  -  -</p><p>- 環境減權（立刻能做） - 縮小攻擊面與權限半徑 - 執行端不裝常駐本地 App、不綁核心帳號 OAuth，僅在人眼盯場時開啟瀏覽器工作階段，做完即斷線；巡檢端不給系統通知與螢幕輔助使用權限。 -</p><p>- 規則與人工流程（軟約束＋人控煞車） - 約束行為邊界與防幻覺 - 區分公開查詢、可逆整理與不可逆寫入；非冪等操作預設不重試、異常即停、看不到的底層狀態標記未知不瞎猜；高風險動作由人眼把關。 -</p><p>- 底層硬閘門（規模化必備） - 程式與網路層強制攔截 - 獨立網路隔離、工具層權限清單、強制二次確認、冪等鍵與不可篡改審計日誌。在未建置前，防線靠的是人盯，不是系統自動防禦。 -</p><p> 原則三｜一動一靜雙節點：用「狀態對帳」取代盲目信任</p><p>單一節點跑久了容易自我合理化，務實做法是拆成一動一靜兩個節點，加上人類握住總開關：</p><p>1. 執行手（桌面端）：負責重型網頁互動與批次整理，只在人眼盯場時運作，配額吃緊或無任務時直接休眠。</p><p>2. 巡檢哨（手機端）：低權限、低頻率運作，專責例行監控、狀態彙整與異常回報。</p><p>3. 隔離信箱對帳協議：</p><p> 兩個節點各自使用獨立專屬信箱，不連主信箱。</p><p> 查信時在查詢條件層鎖定對端發件人，降低外部垃圾信與提示詞注入透過預覽摘要污染上下文的機會；此項列為對抗演練驗證項。</p><p> 同步信採固定結構（單調遞增序號、角色狀態、配額水位、純文字無連結摘要），並採「一發一確認即止」的規則，從設計上切斷兩個機器人互回洗版的無限迴圈。</p><p>&gt; 底線提醒：如果兩個節點用的是同一家廠商的模型與雲端服務，它們本質上是「同一個媽生的」。這套機制叫雙節點狀態對帳，不是獨立制衡，也不是服務級高可用；一旦官方平台大當機，兩邊會同時受影響，最後的斷路器永遠是人類與其他異質工具。</p><p> 脫敏改寫的教學情境｜當配額見底又撞上上游故障，怎麼止血？</p><p>方法論靠不靠譜，順風時看不出來，雙重故障時才現形。以下隱去敏感參數，依真實處置邏輯脫敏改寫為教學情境：</p><p> 情境起點（先認人為失誤）：前期將過多網頁操作集中在桌面端，把週配額逼到剩餘不到一成；緊急將「全面對帳」調慢為較低頻率時，又漏掉了將「低頻檢查」同步降頻，導致它仍維持較高頻率輪詢。</p><p> 雙重夾擊：偏偏在此時，上游服務與節點喚醒同時出現異常。靠著人工檢視狀態回報，抓出「對帳週期與檢查週期不對齊」的落差——若放著持續撞擊異常通道，最後一點配額很快就會空轉歸零。</p><p> 三步受控降級：</p><p>1. 同步降頻止血：將檢查與對帳全面對齊為較低頻率，其餘時段完全靜默，停掉非必要排程。</p><p>2. 人工帶外交接：自動郵件通道異常時，禁止盲目重試；由人類直接把帶時間戳的狀態快照轉交備援節點，鎖定單調序號基準，嚴禁跳號與越權代回確認。</p><p>3. 恢復後對帳收斂：待上游服務恢復連線，確認雙邊狀態與序號基準一致後，由巡檢端接手日常監控，執行端維持低耗損休眠靜待配額重置。</p><p>這不是什麼「全自動無縫切換」，而是標準的受控降級＋人工帶外交接——不靠運氣祈禱系統自己癒合，而是讓人在混亂中把狀態收斂回來。</p><p> 目標與現況落差對照</p><p>- 維度 - 目標狀態 - 個人實驗室現況 -</p><p>-  -  -  -</p><p>- 帳號權限 - 零共用核心憑證或寬鬆授權 - 已透過專屬信箱與工作階段縮減權限，尚未建置完整工具層權限控管 -</p><p>- 模型異質性 - 每個環節皆使用完全獨立的底層模型／供應商 - 雙節點同源共用平台風險，跨模型交叉查核採選擇性使用 -</p><p>- 無人值守運行 - 零人工介入的多步自主執行 - 仍仰賴人工盯場與帶外交接，尚未驗證高併發無人值守 -</p><p> 套用這套方法論前，必須知道的幾大類邊界</p><p>1. 人眼是最後防線，也是規模瓶頸：這套「環境減權＋雙節點對帳＋人工盯場」適合個人單一領域專案；一旦放大到高併發或多團隊產線，人工審核就會變成瓶頸，必須把規則往工具層與程式硬閘門下沉。</p><p>2. 腳本取代逐頁點擊（需守條件）：例如超過 3 筆的重複網頁瀏覽或列表比對，可讓代理寫出唯讀腳本，由你逐行審核後在無寫入環境執行，能大幅降低無效配額消耗；涉及寫入的操作禁止腳本化。</p><p>3. 實測驗證指標（對抗演練紀錄：停機次數、節省配額比例）：上線前建議用四種反例演練（偽造寄件者、重播舊序號信件、故意跳號、外部網頁夾帶誘導指令），並記錄實際觸發停機次數或節省的配額比例，確認真的能擋住再放行。</p><p>結語 能力不是權力。</p><p>AI 原生不是把鑰匙交給機器人去全自動碰運氣，而是看清它會漂移、會犯錯的本性，劃好單一專案的邊界，用對抗合作的思維讓它幹活、受控、可止血。</p><p>Reco Fu｜營運不中斷故障診斷與治理架構｜台中／遠端</p></article>
+<footer><p><a href="https://github.com/RecoFu">GitHub</a> | <a href="https://www.linkedin.com/in/recofu">LinkedIn</a> | <a href="https://www.facebook.com/recofu.page">Facebook Page</a></p></footer></body></html>
