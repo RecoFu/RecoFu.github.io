@@ -111,19 +111,19 @@
             .guide-grid, .contact-ports { grid-template-columns: 1fr; } 
             .lab-links { flex-direction: column; }
         }
-    .protocol-section{padding:10px 14px;margin-bottom:14px;font-size:13px}.protocol-section ul{margin:4px 0;padding-left:18px}.lab-links{font-size:13px}.lab-card{padding:8px 12px}.contact-line{font-family:JetBrains Mono,monospace;font-size:13px;margin:10px 0 18px}.spec-container{max-width:210mm;padding:16mm}#langBtn{position:absolute;top:14px;right:14px;background:#003366;color:#fff;border:0;padding:6px 12px;cursor:pointer}body{font-size:19px;line-height:1.75}.protocol-section{font-size:16px}.lab-links{font-size:16px}.contact-line{font-size:16px}.section-title{font-size:22px}</style>
+    .protocol-section{padding:10px 14px;margin-bottom:14px;font-size:13px}.protocol-section ul{margin:4px 0;padding-left:18px}.lab-links{font-size:13px}.lab-card{padding:8px 12px}.contact-line{font-family:JetBrains Mono,monospace;font-size:13px;margin:10px 0 18px}.spec-container{max-width:210mm;padding:16mm}#langBtn{position:absolute;top:14px;right:14px;background:#003366;color:#fff;border:0;padding:6px 12px;cursor:pointer}body{font-size:19px;line-height:1.75}.protocol-section{font-size:16px}.lab-links{font-size:16px}.contact-line{font-size:16px}.section-title{font-size:22px}#zh{font-size:17.5px}#en{font-size:19px}.section-title{font-size:26px;font-weight:700;margin:30px 0 12px}</style>
 </head>
 <body>
 
 <div class="spec-container"><button id="langBtn" onclick="toggleLang()">EN</button>
     <header>
         <div class="name">Reco Fu</div>
-        <div class="tagline">我很少慌，因為事情就是會來，我透過很多細節能提早知道。問題來了，我自然建框架、立規矩，把因果與證據弄清楚並證明掉，然後才決定根治或放棄。</div>
+        <div class="tagline"><span id="tagZh">我很少慌，因為事情就是會來，我透過很多細節能提早知道。問題來了，我自然建框架、立規矩，把因果與證據弄清楚並證明掉，然後才決定根治或放棄。</span><span id="tagEn" style="display:none">I rarely panic. Trouble always comes, and details tell me early. When it hits, I build a frame, set rules, and prove the cause with evidence. Only then do I fix it at the root or walk away.</span></div>
     </header>
 
     <!-- 💡 介面說明書 -->
     <div class="protocol-section">
-        <div class="protocol-title">🔌 系統協作協議 (User Interface Spec)</div>
+        <div class="protocol-title"><span id="protoZh">🔌 系統協作協議 (User Interface Spec)</span><span id="protoEn" style="display:none">🔌 System Collaboration Protocol (User Interface Spec)</span></div>
         <div class="guide-grid">
             <div class="guide-item">
                 <h5>💪 核心特質 (Pros)</h5>
@@ -179,7 +179,7 @@
 <p style="margin:6px 0">1987–1993 南開電機五專副學士｜1993–2000 FidoNet 節點 6:722/228｜1994–1995 工兵學校資訊兵｜1996–1998 中華電信 PBX｜1999–2003 金融電信與 3G 整合｜2003–2010 量化系統研發與顧問專案｜2010–2016 跨國製造業基礎設施（越南／泰國／柬埔寨）｜2016–2017 跨國線上平台 SRE｜2017.08–2018.05 NDA and consulting transition｜2018–2020 量化與顧問專案｜2020.05–08 雲端容量重調與跨區遷移｜2021–2022 柬埔寨 MIS｜2022–2026 AI 系統整合與治理稽核架構。一生獨自前進，還沒停下。</p>
 <div class="section-title">服務範圍</div>
 <p style="margin:6px 0">營運不中斷的故障診斷、判定與證據保全。我已習慣 AI 團隊，管理職以顧問性質為主。</p>
-</div><div id="en" style="display:none"><p style="margin:6px 0">I rarely panic. Trouble always comes, and details tell me early. When it hits, I build a frame, set rules, and prove the cause with evidence. Only then do I fix it at the root or walk away.</p>
+</div><div id="en" style="display:none">
 <p style="margin:6px 0">Nothing hidden. Nothing inflated. Neither self-effacing nor arrogant. Perhaps worth a quiet pride. And I am curious: in that moment, facing those facts, what would you have done? Why?</p>
 <p style="margin:6px 0">Numbers can be faked. Friction and slippage cannot. Below, every case states both the proof and the weakness.</p>
 <p style="margin:6px 0">VMQ Case | 2016</p>
@@ -236,5 +236,5 @@
     </footer>
 </div>
 
-<script>function toggleLang(){var z=document.getElementById("zh"),e=document.getElementById("en"),b=document.getElementById("langBtn");if(z.style.display=="none"){z.style.display="";e.style.display="none";b.textContent="EN"}else{z.style.display="none";e.style.display="";b.textContent="中文"}}</script></body>
+<script>function toggleLang(){var z=document.getElementById("zh"),e=document.getElementById("en"),b=document.getElementById("langBtn"),tz=document.getElementById("tagZh"),te=document.getElementById("tagEn"),pz=document.getElementById("protoZh"),pe=document.getElementById("protoEn");if(z.style.display=="none"){z.style.display="";e.style.display="none";tz.style.display="";te.style.display="none";pz.style.display="";pe.style.display="none";b.textContent="EN"}else{z.style.display="none";e.style.display="";tz.style.display="none";te.style.display="";pz.style.display="none";pe.style.display="";b.textContent="中文"}}</script></body>
 </html>
