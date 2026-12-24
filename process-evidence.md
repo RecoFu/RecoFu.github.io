@@ -1,95 +1,57 @@
-# Reco Fu｜透過細節提早知道，建框架、立規矩，證明後才能根治或放棄
+# 過程證據：判斷歷程與手法
 
-我很少慌，因為事情就是會來，我透過很多細節能提早知道。問題來了，我自然建框架、立規矩，把因果與證據弄清楚並證明掉，然後才決定根治或放棄。
+## 定錨（Reco 定版，不再改變）
 
-不遮掩，不誇大，不自卑，不自大；也許值得驕傲。而我也會很好奇——在那個當下、面對那個狀況，你會怎麼做？為什麼？
+不要用現在的標準看待過去已發生的事實與歷程。證據有效度，數字可假，過去歷程摩擦滑價不能假，我們就專注寫判斷歷程手法。
 
-數字可假，摩擦滑價不能假。以下每段，證據在哪、弱點在哪，都寫明。
+過去事件攤開當時資訊集／約束／判斷／摩擦／留痕，不強制現在可點連結；現在資產才優先掛公開連結。絕不可能提出的只點印象點，口頭講且承認記憶偏差。口述與聽者之間是現實摩擦，無 AI 可控。
 
-## VMQ 案｜2016
-細節先到：VM 隨機斷網、host 正常、同 host 部分死亡部分存活，存活者在 cluster 內遷移湧動，無規律。
-架構：無停機窗口，一邊開車一邊修車；什麼資料都收，用 Splunk 篩，感測器佈建。
-證明：廠商推諉，新加坡上海雙線同時聯絡，窮盡收集自證 Broadcom VMQ 驅動缺陷，原廠重現承認更版。整體效能約 85% 是估計、無法統計，不寫量測值。
-處置：逐批更新驗證，服務沒停，約兩百機櫃（估計）、10 domains。
-戰損：逐批更換耗時，董事會第一時間質疑我，報告處置、經濟效益評估方法與測試結果。
+## 第一段（Proof 版，Reco 指定放這版）
 
-## 勒索案｜2015
-細節先到：八月起已知勒索病毒存在。「每日待辦」純文字檔置 NAS 主目錄，不設權限管制，過防火牆對外開放讀寫，IT 五人每小時更新當白板。12/08 白板異常。為什麼敢把檔案對外全開，可以問我。
-架構：離線、驗互備、隔離、逐台確認，產線不停是硬約束。
-證明：當年誤標 Crypt0L0cker，log 保存十年證明 CryptoWall 4.0，我自己修正。事實與推估分開寫。
-處置：隔天根因報告，沒有跳過隔離驗證搶快。
-戰損：一台觸發，波及 3 部門約 10G，損失一天，產線沒停。偵測慢了一夜，被動 canary 的極限就是隔日發現。
+2012 年：航海家一號飛離太陽系，李飛飛與輝達剛交會，比特幣還在無人聞問的階段。那一年，我在沒人看好時，上線了一套無人值守的自動化系統。約束是人在海外、系統在台中；判斷是不預測，只量測，分艙、熔斷、封存，全部事前定義。
 
-## 小鼠案｜2012–2020 無人全自動交易專案
-細節先到：2012 全世界瘋馬雅末日，我只花半月薪 5 萬監控市場實驗，買資訊不買報酬。
-架構：分艙封頂、外部盯部位、封存，人在海外系統照跑，無 hard stop-loss 是事實不修飾。
-證明：1,427 trades（2013–2019）逐筆封存可查，原始紀錄在 GitHub。
-處置：證明不了就停，門檻事先定。
-戰損：2012 入金 5 萬、累計入金 41 萬、2019 峰值約 135 萬、2020-03-18 約 97% 回撤自動清算。
+2015 年：我在柬埔寨的工廠，獨自處理一場勒索病毒，當時沒有原廠支援、不能整條產線停擺。判斷順序是先驗證互備，再隔離共享磁碟，產線續跑，報告把事實與推估分開寫。
+今天看起來理所當然的每一步，只因為當時的代價已經付清。
 
-## AWS 案｜2020.05–08
-細節先到：約 50 台 AWS 容量重調，監控看得到指標狀態，看不到業務正確性。
-架構：新建 Region，批次線上轉移，我負責架構監控，Prometheus／Grafana。
-證明：每批驗收判定不能由監控代替，作法面談說明；NDA 方法公開、原始資料不外帶。
-處置：驗證通過才收尾，不跳批。
-戰損：額度需求低於實體機規模、細節接案保密；殘留就是監控極限本身。
+主線歸屬：故障診斷、判定與證據保全；合規稽核證據鏈；前沿系統探索與 AI 工作流落地，量化驗證前後差異。
 
-## 證據鏈作法
-合規稽核要的不是標準名稱，是文件、紀錄與現場對得起來。證據保全不等於證據公開。
+## 第二段：四案例
 
-## 時間軸
-1987–1993 南開電機五專副學士｜1993–2000 FidoNet 節點 6:722/228｜1994–1995 工兵學校資訊兵｜1996–1998 中華電信 PBX｜1999–2003 金融電信與 3G 整合｜2003–2010 量化系統研發與顧問專案｜2010–2016 跨國製造業基礎設施（越南／泰國／柬埔寨）｜2016–2017 跨國線上平台 SRE｜2017.08–2018.05 NDA and consulting transition｜2018–2020 量化與顧問專案｜2020.05–08 雲端容量重調與跨區遷移｜2021–2022 柬埔寨 MIS｜2022–2026 AI 系統整合與治理稽核架構。一生獨自前進，還沒停下。
+### 案例一 VMQ：一邊開車一邊修車（主線 1）
 
-## 服務範圍
-營運不中斷的故障診斷、判定與證據保全。我已習慣 AI 團隊，管理職以顧問性質為主。
+當時條件：大型線上平台，SLA 四個九，不可能重開機。整體效能降至約 85%，受影響的 VM 不是變慢，是斷線。
+摩擦訊號：先聽到同事抱怨才去追查，同事拍下問題後正式收集。無目標、無線索時什麼都收：硬體感測、Windows event、cluster event、DNS、F5、防火牆、外部資料。公司規模巨大，只能用 Splunk 篩。
+手法：2016 年以 Cacti＋MIBs＋Splunk 收齊可觀測狀態、對齊事件時序，不先猜答案，讓「問題是否已解決」變成可檢驗狀態。
+取捨：求助廠商被推諉，新加坡與上海雙線同時聯絡。我問：「你們不方便提供資料沒關係，有沒有我還沒有查到的，可以暗示一下？」結果什麼都沒有。只能窮盡收集、自證到底，證據本身形成採購壓力。
+留痕：自己找出 Broadcom VMQ，原廠重現、更版，公開錨點 KB2986895。逐批更換，服務沒停。處置方案、經濟效益評估方法與測試結果報告董事會。2017.07 離任前未再發生。內部時間點涉 NDA，不給。
+殘留／極限：逐批更換耗時，靠報告董事會才拿到更版窗口——這是組織摩擦，不是技術極限。
+可轉移方法：收齊可觀測狀態 → 對照公開 KB → 重現逼原廠承認 → 分批驗證。
 
-Reco Fu · 台中／遠距 · LinkedIn in/recofu · GitHub RecoFu
+### 案例二 勒索 canary：感測器先放好（主線 1+2）
 
+當時條件：2015 年就知道勒索病毒存在。工廠端沒有原廠支援，不能整體停線。
+摩擦訊號：先放一個沒有權限的純文字檔當 canary。12 月開每日待辦，發現異常。
+判斷：先通知主管，再趕往另一廠區緊急處理 NAS 共用盤。離線、驗互備、隔離、逐台確認，順序不亂。
+取捨：不先追求漂亮數字，先判定擴散範圍與生產是否受影響。
+留痕：僅一台受影響，產線沒停，隔天根因報告。三年後台積電同病相憐（公開 Proof 版可改不點名：三年後同類病毒也讓大型晶圓廠停機）。
+殘留／極限：canary 是被動偵測，不是主動防禦；若加密先於告警，這套會慢一步。
 
----
+### 案例三 小鼠（帳號驗證專案）：1,427 筆摩擦指紋（主線 1）
 
-# Reco Fu | See early through details. Frame. Set rules. Prove first, then fix at the root or walk away.
-I rarely panic. Trouble always comes, and details tell me early. When it hits, I build a frame, set rules, and prove the cause with evidence. Only then do I fix it at the root or walk away.
+當時條件：2012 年交易全自動，正式紀錄 2013 至 2019。
+摩擦訊號：每筆時間戳與滑價，初期信號彈跳與摩擦都留在紀錄裡，沒修掉。
+判斷：價值不在報酬數字，在決策軌跡可逐筆查。
+取捨：不修掉初期彈跳與滑價，不挑漂亮區間呈現。
+留痕：1,427 trades，公開紀錄以 GitHub 為準。數字退為背景，摩擦是證據。
+殘留／極限：無 hard stop-loss 的教訓照寫，不藏。
 
-Nothing hidden. Nothing inflated. Neither self-effacing nor arrogant. Perhaps worth a quiet pride. And I am curious: in that moment, facing those facts, what would you have done? Why?
+### 案例四 雲端平台容量重調與跨區遷移（代號 Ph-5，主線 3）
 
-Numbers can be faked. Friction and slippage cannot. Below, every case states both the proof and the weakness.
+當時條件：2020.05–08，台中接案，約 50 台 AWS，勞健保可查；公開版不寫產業與雇主名。
+判斷：他處已證實實體機全上雲可行，任務是容量重調，以低於實體機的額度規模運行；不原地改，新建 Region 後批次線上轉移，降低切換風險。
+監控：本人負責監控，2020 年用 Prometheus／Grafana 看指標與批次轉移後狀態。LibreNMS 是 2022 年才用，不寫進本案，脫敏圖已拿掉。
+留痕：脫敏重繪架構圖（入口 A/B/C、前置層、Region 1 新建、前端／應用層／後端／資料庫、監控）。細節因接案保密；監控設計與驗收邏輯可面談說明。
+摩擦：容量要低於實體機規模、切換不能停，批次轉移每批都要驗證狀態才收尾。
+取捨：不原地改，寧可新建 Region 批次線上轉移，換取切換風險可控。
+殘留／極限：每批切換後最先看的 1–2 個指標待 Reco 補，未補前不編；細節因接案保密。
 
-VMQ Case | 2016
-Signal: VMs dropped network at random while hosts stayed healthy. On the same host, some VMs died and others lived. Survivors migrated across the cluster with no clear pattern.
-Frame: No downtime window. We fixed the car while driving. Deployed sensors, collected everything, and filtered with Splunk.
-Proof: Vendors blamed each other. I worked both Singapore and Shanghai lines at once, gathered exhaustive logs, and proved a Broadcom VMQ driver defect. The vendor reproduced it, admitted fault, and patched it. Overall capacity (~85%) was an estimate, not a measured metric.
-Action: Patched and verified in batches. Service never stopped across ~200 racks (estimated) and 10 domains.
-Cost: Batch rollouts took time. The board questioned me first. I presented the plan, cost-benefit method, and test results.
-
-Ransomware Case | 2015
-Signal: I knew of ransomware threats since August. Placed a plain-text "Daily To-Do" file in the NAS root with no permissions, open for read/write through the firewall. Five IT staff updated it hourly as a whiteboard. On Dec 8, the file was encrypted. Ask me why I dared leave it open.
-Frame: Take offline, verify backups, isolate, check machine by machine. Keeping the production line running was a hard rule.
-Proof: Logged as Crypt0L0cker at the time. Kept the logs for ten years, re-checked, and self-corrected to CryptoWall 4.0. Facts and estimates stay separate.
-Action: Delivered the root-cause report the next day. Never skipped isolation checks for speed.
-Cost: One PC triggered it. Hit 3 departments (~10 GB). Lost one day of data; production never stopped. Detection lagged by one night—the built-in limit of a passive canary.
-
-Mouse Case | 2012–2020 Unattended Algo Trading
-Signal: In 2012, the world chased the Mayan apocalypse. I put half a month's pay (50K) into a live market experiment—buying data, not returns.
-Frame: Ring-fenced capital, external position monitoring, full logs. Ran unattended while I worked overseas. No hard stop-loss—stated as fact, not excused.
-Proof: 1,427 trades (2013–2019) logged line by line. Raw records are public on GitHub.
-Action: Stopped when proof failed. Thresholds were set in advance.
-Cost: 50K initial, 410K total in, ~1.35M peak (2019), ~97% drawdown and auto-liquidation on 2020-03-18.
-
-AWS Case | 2020.05–08
-Signal: ~50 AWS instances resized and migrated. Monitoring shows system metrics, not business correctness.
-Frame: Built new Regions for phased live migration. I owned the monitoring architecture (Prometheus / Grafana).
-Proof: Monitoring cannot replace batch sign-off. Method shared in interviews; under NDA, structure is public, raw data stays behind.
-Action: Closed each batch only after verification. No skipped steps.
-Cost: Quota was lower than bare-metal scale; client details under NDA. Residual risk: the blind spot of monitoring itself.
-
-Evidence Chain
-Compliance audits do not care about standard names. They care that documents, logs, and reality match. Preserving evidence is not publishing it.
-
-Timeline
-1987–1993 Associate Degree, Electrical Engineering, Nan Kai Junior College | 1993–2000 FidoNet Node 6:722/228 | 1994–1995 IT Specialist, Army Engineer School | 1996–1998 Chunghwa Telecom PBX | 1999–2003 Financial Telecom & 3G Integration | 2003–2010 Quantitative Systems & Consulting | 2010–2016 Overseas Manufacturing Infrastructure (Vietnam / Thailand / Cambodia) | 2016–2017 Global Online Platform SRE | 2017.08–2018.05 NDA and Consulting Transition | 2018–2020 Quantitative & Consulting Projects | 2020.05–08 Cloud Capacity Resizing & Cross-Region Migration | 2021–2022 Cambodia MIS | 2022–2026 AI Systems Integration & Governance Audit Architecture. Moving forward alone, still going.
-
-Scope
-Non-disruptive fault diagnosis, root-cause judgment, and evidence preservation. Experienced with AI teams; management roles are advisory only.
-
-Reco Fu · Taichung / Remote · LinkedIn in/recofu · GitHub RecoFu
