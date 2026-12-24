@@ -111,14 +111,14 @@
             .guide-grid, .contact-ports { grid-template-columns: 1fr; } 
             .lab-links { flex-direction: column; }
         }
-    </style>
+    .protocol-section{padding:10px 14px;margin-bottom:14px;font-size:13px}.protocol-section ul{margin:4px 0;padding-left:18px}.lab-links{font-size:13px}.lab-card{padding:8px 12px}.contact-line{font-family:JetBrains Mono,monospace;font-size:13px;margin:10px 0 18px}.spec-container{max-width:210mm;padding:16mm}#langBtn{position:absolute;top:14px;right:14px;background:#003366;color:#fff;border:0;padding:6px 12px;cursor:pointer}</style>
 </head>
 <body>
 
-<div class="spec-container">
+<div class="spec-container"><button id="langBtn" onclick="toggleLang()">EN</button>
     <header>
-        <div class="name">傅瑞乾 Reco Fu</div>
-        <div class="tagline">Every project since 1984 follows exactly this transformation: Convert ambiguity into evidence.</div>
+        <div class="name">Reco Fu</div>
+        <div class="tagline">我很少慌，因為事情就是會來，我透過很多細節能提早知道。問題來了，我自然建框架、立規矩，把因果與證據弄清楚並證明掉，然後才決定根治或放棄。</div>
     </header>
 
     <!-- 💡 介面說明書 -->
@@ -145,82 +145,75 @@
     </div>
 
     <!-- 📡 通訊埠 (Contact Ports) -->
-    <div class="contact-ports">
-        <a href="mailto:reco.fu@gmail.com" class="port-card">
-            <strong>EMAIL</strong> <span>reco.fu@gmail.com</span>
-        </a>
-        <a href="https://www.linkedin.com/in/recofu/" target="_blank" class="port-card">
-            <strong>LINKEDIN</strong> <span>in/recofu</span>
-        </a>
-        <a href="https://pda.104.com.tw/profile/share/jLvRSTxdj3PtJwQt4cCOoMIYbOmq5i5T" target="_blank" class="port-card">
-            <strong>104</strong> <span>Reco Fu Profile</span>
-        </a>
-    </div>
-
-    <!-- ⚔️ 十場實證紀錄 -->
-    <div class="section-title">📜 歷史真跡紀錄 <span>(MTM CALIBRATED)</span></div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>2022–至今 | 自主研究與專案：AI 工作流與治理</span> <span>Independent Research</span></div>
-        <div class="battle-line-2">長文件分析、LLM 工作流程整合與 agent 權限邊界研究；證據見對抗合作架構文章與 IaC lab。</div>
-        <div class="battle-line-3">與數個 AI 高強度對練，校正非線性風險，確保大模型在企業環境的穩定運行。</div>
-    </div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>2021–2022 | 柬埔寨 Pih Group MIS 副理</span> <span>MIS Sub-Manager</span></div>
-        <div class="battle-line-2">500+ 員工與設備規模，ISO 與 C-TPAT 稽核文件準備與證據鏈整理。</div>
-        <div class="battle-line-3">在極端異地環境建置據點，從零建構工廠數據化與自動化架構。</div>
-    </div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>2016.03–2017.07 | LF Internet SRE 系統工程師</span> <span>SRE Specialist</span></div>
-        <div class="battle-line-2">Broadcom NIC／VMQ 故障隔離：大批 VM 無反應、故障移轉，保留現場量測定位瓶頸。</div>
-        <div class="battle-line-3">VMQ 故障隔離：保留現場量測、Splunk 彙整 MIBs 與 log、與原廠重現並逐批更換維持 SLA。</div>
-    </div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>2015 | 柬埔寨勒索病毒戰役：8 小時救援</span> <span>Crisis Management</span></div>
-        <div class="battle-line-2">勒索事件處置：生產流程未受影響，本廠網路服務中斷約 8 小時，隔日交付含根因與證據的 RCI 報告。</div>
-        <div class="battle-line-3">24 小時內交付 Root Cause 報告並重構防禦體系，架構先限制爆炸半徑，事後以證據供決策。</div>
-    </div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>2010–2014 | 越南與泰國 MIS 建廠治理</span> <span>Regional IT Lead</span></div>
-        <div class="battle-line-2">志強與 TY 海外廠 IT 基礎建設與稽核 SOP；非 ERP 導入，ERP 僅歷史經歷。</div>
-        <div class="battle-line-3">在泰國政治動盪期間維持機房運作，平衡專業技術與地區風險管理。</div>
-    </div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>2003–2020 | 無人值守量化系統開發</span> <span>Quant Architect</span></div>
-        <div class="battle-line-2">2012.12 啟動、2013 起正式紀錄；累計入金 41 萬，2019 峰值權益 135 萬。</div>
-        <div class="battle-line-3">無 hard stop-loss，2020-03-18 約 97% 回撤自動清算、紀錄完整；風控教訓與日誌證據鏈並存。</div>
-    </div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>1999–2003 | 中部金融機構網路整合與 3G 核心部署</span> <span>Infrastructure</span></div>
-        <div class="battle-line-2">金融機構 ATM/T1 網路整合（證交所、期交所、集保中心節點），協助部署台中首座 Nokia 3G 核心站。</div>
-        <div class="battle-line-3">在高併發金融命脈環境中，維持交易路由可用性與可查核紀錄。</div>
-    </div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>1996–1998 | 電信計費與交換系統整合</span> <span>System Integration</span></div>
-        <div class="battle-line-2">中華電信 PBX 與催費流程系統整合。</div>
-        <div class="battle-line-3">處理國家級海量敏感數據，實證了高吞吐量物理環境下的穩定性與零殘留防禦。</div>
-    </div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>1994–1995 | 國軍精實專案與資訊兵</span> <span>Military Automation</span></div>
-        <div class="battle-line-2">於高雄工兵學校獨立完成測考題庫與資料庫電腦化，顯著提升軍事單位作業效率。</div>
-        <div class="battle-line-3">在嚴謹環境下展現高品質交付，開啟「人、機、法、環」之體系整合生涯。</div>
-    </div>
-
-    <div class="battle-record">
-        <div class="battle-line-1"><span>1984–1993 | FidoNet 先驅與電機工程基礎</span> <span>The Genesis</span></div>
-        <div class="battle-line-2">南開電機工程出身。建立台灣首批 FidoNet 節點 (6:722/228)，奠定底層邏輯。</div>
-        <div class="battle-line-3">從 0 軌與 MBR 級別定義協議安全，確立了拒絕黑盒、追求物理真實的系統基因。</div>
-    </div>
-
-    <!-- 🔗 實證連結 -->
+    <div class="contact-line">EMAIL reco.fu@gmail.com · LINKEDIN in/recofu · 104 Reco Fu Profile</div><!-- ⚔️ 十場實證紀錄 -->
+    <div id="zh"><p style="margin:6px 0">我很少慌，因為事情就是會來，我透過很多細節能提早知道。問題來了，我自然建框架、立規矩，把因果與證據弄清楚並證明掉，然後才決定根治或放棄。</p>
+<p style="margin:6px 0">不遮掩，不誇大，不自卑，不自大；也許值得驕傲。而我也會很好奇——在那個當下、面對那個狀況，你會怎麼做？為什麼？</p>
+<p style="margin:6px 0">數字可假，摩擦滑價不能假。以下每段，證據在哪、弱點在哪，都寫明。</p>
+<div class="section-title">VMQ 案｜2016</div>
+<p style="margin:6px 0">細節先到：VM 隨機斷網、host 正常、同 host 部分死亡部分存活，存活者在 cluster 內遷移湧動，無規律。</p>
+<p style="margin:6px 0">架構：無停機窗口，一邊開車一邊修車；什麼資料都收，用 Splunk 篩，感測器佈建。</p>
+<p style="margin:6px 0">證明：廠商推諉，新加坡上海雙線同時聯絡，窮盡收集自證 Broadcom VMQ 驅動缺陷，原廠重現承認更版。整體效能約 85% 是估計、無法統計，不寫量測值。</p>
+<p style="margin:6px 0">處置：逐批更新驗證，服務沒停，約兩百機櫃（估計）、10 domains。</p>
+<p style="margin:6px 0">戰損：逐批更換耗時，董事會第一時間質疑我，報告處置、經濟效益評估方法與測試結果。</p>
+<div class="section-title">勒索案｜2015</div>
+<p style="margin:6px 0">細節先到：八月起已知勒索病毒存在。「每日待辦」純文字檔置 NAS 主目錄，不設權限管制，過防火牆對外開放讀寫，IT 五人每小時更新當白板。12/08 白板異常。為什麼敢把檔案對外全開，可以問我。</p>
+<p style="margin:6px 0">架構：離線、驗互備、隔離、逐台確認，產線不停是硬約束。</p>
+<p style="margin:6px 0">證明：當年誤標 Crypt0L0cker，log 保存十年證明 CryptoWall 4.0，我自己修正。事實與推估分開寫。</p>
+<p style="margin:6px 0">處置：隔天根因報告，沒有跳過隔離驗證搶快。</p>
+<p style="margin:6px 0">戰損：一台觸發，波及 3 部門約 10G，損失一天，產線沒停。偵測慢了一夜，被動 canary 的極限就是隔日發現。</p>
+<div class="section-title">小鼠案｜2012–2020 無人全自動交易專案</div>
+<p style="margin:6px 0">細節先到：2012 全世界瘋馬雅末日，我只花半月薪 5 萬監控市場實驗，買資訊不買報酬。</p>
+<p style="margin:6px 0">架構：分艙封頂、外部盯部位、封存，人在海外系統照跑，無 hard stop-loss 是事實不修飾。</p>
+<p style="margin:6px 0">證明：1,427 trades（2013–2019）逐筆封存可查，原始紀錄在 GitHub。</p>
+<p style="margin:6px 0">處置：證明不了就停，門檻事先定。</p>
+<p style="margin:6px 0">戰損：2012 入金 5 萬、累計入金 41 萬、2019 峰值約 135 萬、2020-03-18 約 97% 回撤自動清算。</p>
+<div class="section-title">AWS 案｜2020.05–08</div>
+<p style="margin:6px 0">細節先到：約 50 台 AWS 容量重調，監控看得到指標狀態，看不到業務正確性。</p>
+<p style="margin:6px 0">架構：新建 Region，批次線上轉移，我負責架構監控，Prometheus／Grafana。</p>
+<p style="margin:6px 0">證明：每批驗收判定不能由監控代替，作法面談說明；NDA 方法公開、原始資料不外帶。</p>
+<p style="margin:6px 0">處置：驗證通過才收尾，不跳批。</p>
+<p style="margin:6px 0">戰損：額度需求低於實體機規模、細節接案保密；殘留就是監控極限本身。</p>
+<div class="section-title">證據鏈作法</div>
+<p style="margin:6px 0">合規稽核要的不是標準名稱，是文件、紀錄與現場對得起來。證據保全不等於證據公開。</p>
+<div class="section-title">時間軸</div>
+<p style="margin:6px 0">1987–1993 南開電機五專副學士｜1993–2000 FidoNet 節點 6:722/228｜1994–1995 工兵學校資訊兵｜1996–1998 中華電信 PBX｜1999–2003 金融電信與 3G 整合｜2003–2010 量化系統研發與顧問專案｜2010–2016 跨國製造業基礎設施（越南／泰國／柬埔寨）｜2016–2017 跨國線上平台 SRE｜2017.08–2018.05 NDA and consulting transition｜2018–2020 量化與顧問專案｜2020.05–08 雲端容量重調與跨區遷移｜2021–2022 柬埔寨 MIS｜2022–2026 AI 系統整合與治理稽核架構。一生獨自前進，還沒停下。</p>
+<div class="section-title">服務範圍</div>
+<p style="margin:6px 0">營運不中斷的故障診斷、判定與證據保全。我已習慣 AI 團隊，管理職以顧問性質為主。</p>
+<p style="margin:6px 0">Reco Fu · 台中／遠距 · LinkedIn in/recofu · GitHub RecoFu</p></div><div id="en" style="display:none"><p style="margin:6px 0">I rarely panic. Trouble always comes, and details tell me early. When it hits, I build a frame, set rules, and prove the cause with evidence. Only then do I fix it at the root or walk away.</p>
+<p style="margin:6px 0">Nothing hidden. Nothing inflated. Neither self-effacing nor arrogant. Perhaps worth a quiet pride. And I am curious: in that moment, facing those facts, what would you have done? Why?</p>
+<p style="margin:6px 0">Numbers can be faked. Friction and slippage cannot. Below, every case states both the proof and the weakness.</p>
+<p style="margin:6px 0">VMQ Case | 2016</p>
+<p style="margin:6px 0">Signal: VMs dropped network at random while hosts stayed healthy. On the same host, some VMs died and others lived. Survivors migrated across the cluster with no clear pattern.</p>
+<p style="margin:6px 0">Frame: No downtime window. We fixed the car while driving. Deployed sensors, collected everything, and filtered with Splunk.</p>
+<p style="margin:6px 0">Proof: Vendors blamed each other. I worked both Singapore and Shanghai lines at once, gathered exhaustive logs, and proved a Broadcom VMQ driver defect. The vendor reproduced it, admitted fault, and patched it. Overall capacity (~85%) was an estimate, not a measured metric.</p>
+<p style="margin:6px 0">Action: Patched and verified in batches. Service never stopped across ~200 racks (estimated) and 10 domains.</p>
+<p style="margin:6px 0">Cost: Batch rollouts took time. The board questioned me first. I presented the plan, cost-benefit method, and test results.</p>
+<p style="margin:6px 0">Ransomware Case | 2015</p>
+<p style="margin:6px 0">Signal: I knew of ransomware threats since August. Placed a plain-text &quot;Daily To-Do&quot; file in the NAS root with no permissions, open for read/write through the firewall. Five IT staff updated it hourly as a whiteboard. On Dec 8, the file was encrypted. Ask me why I dared leave it open.</p>
+<p style="margin:6px 0">Frame: Take offline, verify backups, isolate, check machine by machine. Keeping the production line running was a hard rule.</p>
+<p style="margin:6px 0">Proof: Logged as Crypt0L0cker at the time. Kept the logs for ten years, re-checked, and self-corrected to CryptoWall 4.0. Facts and estimates stay separate.</p>
+<p style="margin:6px 0">Action: Delivered the root-cause report the next day. Never skipped isolation checks for speed.</p>
+<p style="margin:6px 0">Cost: One PC triggered it. Hit 3 departments (~10 GB). Lost one day of data; production never stopped. Detection lagged by one night—the built-in limit of a passive canary.</p>
+<p style="margin:6px 0">Mouse Case | 2012–2020 Unattended Algo Trading</p>
+<p style="margin:6px 0">Signal: In 2012, the world chased the Mayan apocalypse. I put half a month&#x27;s pay (50K) into a live market experiment—buying data, not returns.</p>
+<p style="margin:6px 0">Frame: Ring-fenced capital, external position monitoring, full logs. Ran unattended while I worked overseas. No hard stop-loss—stated as fact, not excused.</p>
+<p style="margin:6px 0">Proof: 1,427 trades (2013–2019) logged line by line. Raw records are public on GitHub.</p>
+<p style="margin:6px 0">Action: Stopped when proof failed. Thresholds were set in advance.</p>
+<p style="margin:6px 0">Cost: 50K initial, 410K total in, ~1.35M peak (2019), ~97% drawdown and auto-liquidation on 2020-03-18.</p>
+<p style="margin:6px 0">AWS Case | 2020.05–08</p>
+<p style="margin:6px 0">Signal: ~50 AWS instances resized and migrated. Monitoring shows system metrics, not business correctness.</p>
+<p style="margin:6px 0">Frame: Built new Regions for phased live migration. I owned the monitoring architecture (Prometheus / Grafana).</p>
+<p style="margin:6px 0">Proof: Monitoring cannot replace batch sign-off. Method shared in interviews; under NDA, structure is public, raw data stays behind.</p>
+<p style="margin:6px 0">Action: Closed each batch only after verification. No skipped steps.</p>
+<p style="margin:6px 0">Cost: Quota was lower than bare-metal scale; client details under NDA. Residual risk: the blind spot of monitoring itself.</p>
+<p style="margin:6px 0">Evidence Chain</p>
+<p style="margin:6px 0">Compliance audits do not care about standard names. They care that documents, logs, and reality match. Preserving evidence is not publishing it.</p>
+<p style="margin:6px 0">Timeline</p>
+<p style="margin:6px 0">1987–1993 Associate Degree, Electrical Engineering, Nan Kai Junior College | 1993–2000 FidoNet Node 6:722/228 | 1994–1995 IT Specialist, Army Engineer School | 1996–1998 Chunghwa Telecom PBX | 1999–2003 Financial Telecom &amp; 3G Integration | 2003–2010 Quantitative Systems &amp; Consulting | 2010–2016 Overseas Manufacturing Infrastructure (Vietnam / Thailand / Cambodia) | 2016–2017 Global Online Platform SRE | 2017.08–2018.05 NDA and Consulting Transition | 2018–2020 Quantitative &amp; Consulting Projects | 2020.05–08 Cloud Capacity Resizing &amp; Cross-Region Migration | 2021–2022 Cambodia MIS | 2022–2026 AI Systems Integration &amp; Governance Audit Architecture. Moving forward alone, still going.</p>
+<p style="margin:6px 0">Scope</p>
+<p style="margin:6px 0">Non-disruptive fault diagnosis, root-cause judgment, and evidence preservation. Experienced with AI teams; management roles are advisory only.</p>
+<p style="margin:6px 0">Reco Fu · Taichung / Remote · LinkedIn in/recofu · GitHub RecoFu</p></div>
+<!-- 🔗 實證連結 -->
     <div class="section-title">🧪 實證項目 (Empirical Projects) <span>(TAMPER-EVIDENT, HASH-CHAINED LOG)</span></div>
     <div class="lab-links">
         <a href="https://github.com/RecoFu/mouse-account-verification" target="_blank" class="lab-card">
@@ -243,5 +236,5 @@
     </footer>
 </div>
 
-</body>
+<script>function toggleLang(){var z=document.getElementById("zh"),e=document.getElementById("en"),b=document.getElementById("langBtn");if(z.style.display=="none"){z.style.display="";e.style.display="none";b.textContent="EN"}else{z.style.display="none";e.style.display="";b.textContent="中文"}}</script></body>
 </html>
