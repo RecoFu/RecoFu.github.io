@@ -111,7 +111,7 @@
             .guide-grid, .contact-ports { grid-template-columns: 1fr; } 
             .lab-links { flex-direction: column; }
         }
-    .protocol-section{padding:10px 14px;margin-bottom:14px;font-size:13px}.protocol-section ul{margin:4px 0;padding-left:18px}.lab-links{font-size:13px}.lab-card{padding:8px 12px}.contact-line{font-family:JetBrains Mono,monospace;font-size:13px;margin:10px 0 18px}.spec-container{max-width:210mm;padding:16mm}#langBtn{position:absolute;top:14px;right:14px;background:#003366;color:#fff;border:0;padding:6px 12px;cursor:pointer}body{font-size:19px;line-height:1.75}.protocol-section{font-size:16px}.lab-links{font-size:16px}.contact-line{font-size:16px}.section-title{font-size:22px}#zh{font-size:17.5px}#en{font-size:19px}.section-title{font-size:26px;font-weight:700;margin:30px 0 12px}.spec-container{max-width:210mm;width:210mm;padding:14mm 12mm}body{padding:20px 0}@media(max-width:820px){.spec-container{width:100%;padding:20px 16px}}.spec-container{max-width:250mm;width:250mm;padding:14mm 12mm}@media(max-width:980px){.spec-container{width:100%}}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 18px;font-size:15px;margin:10px 0}@media(max-width:700px){.timeline{grid-template-columns:1fr 1fr}}</style>
+    .protocol-section{padding:10px 14px;margin-bottom:14px;font-size:13px}.protocol-section ul{margin:4px 0;padding-left:18px}.lab-links{font-size:13px}.lab-card{padding:8px 12px}.contact-line{font-family:JetBrains Mono,monospace;font-size:13px;margin:10px 0 18px}.spec-container{max-width:210mm;padding:16mm}#langBtn{position:absolute;top:14px;right:14px;background:#003366;color:#fff;border:0;padding:6px 12px;cursor:pointer}body{font-size:19px;line-height:1.75}.protocol-section{font-size:16px}.lab-links{font-size:16px}.contact-line{font-size:16px}.section-title{font-size:22px}#zh{font-size:17.5px}#en{font-size:19px}.section-title{font-size:26px;font-weight:700;margin:30px 0 12px}.spec-container{max-width:210mm;width:210mm;padding:14mm 12mm}body{padding:20px 0}@media(max-width:820px){.spec-container{width:100%;padding:20px 16px}}.spec-container{max-width:250mm;width:250mm;padding:14mm 12mm}@media(max-width:980px){.spec-container{width:100%}}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 18px;font-size:15px;margin:10px 0}@media(max-width:700px){.timeline{grid-template-columns:1fr 1fr}}strong{color:#003366}</style>
 </head>
 <body>
 
@@ -128,29 +128,29 @@
 
 
 <div class="section-title">VMQ 案｜2016</div>
-<p style="margin:6px 0">細節先到：VM 隨機斷網、host 正常、同 host 部分死亡部分存活，存活者在 cluster 內遷移湧動，無規律。</p>
-<p style="margin:6px 0">架構：無停機窗口，一邊開車一邊修車；什麼資料都收，用 Splunk 篩，感測器佈建。</p>
-<p style="margin:6px 0">證明：廠商推諉，新加坡上海雙線同時聯絡，窮盡收集自證 Broadcom VMQ 驅動缺陷，原廠重現承認更版。整體效能約 85% 是估計、無法統計，不寫量測值。</p>
-<p style="margin:6px 0">處置：逐批更新驗證，服務沒停，約兩百機櫃（估計）、10 domains。</p>
-<p style="margin:6px 0">戰損：逐批更換耗時，董事會第一時間質疑我，報告處置、經濟效益評估方法與測試結果。</p>
+<p style="margin:6px 0"><strong>細節先到：</strong>VM 隨機斷網、host 正常、同 host 部分死亡部分存活，存活者在 cluster 內遷移湧動，無規律。</p>
+<p style="margin:6px 0"><strong>架構：</strong>無停機窗口，一邊開車一邊修車；什麼資料都收，用 Splunk 篩，感測器佈建。</p>
+<p style="margin:6px 0"><strong>證明：</strong>廠商推諉，新加坡上海雙線同時聯絡，窮盡收集自證 Broadcom VMQ 驅動缺陷，原廠重現承認更版。整體效能約 85% 是估計、無法統計，不寫量測值。</p>
+<p style="margin:6px 0"><strong>處置：</strong>逐批更新驗證，服務沒停，約兩百機櫃（估計）、10 domains。</p>
+<p style="margin:6px 0"><strong>戰損：</strong>逐批更換耗時，董事會第一時間質疑我，報告處置、經濟效益評估方法與測試結果。</p>
 <div class="section-title">勒索案｜2015</div>
-<p style="margin:6px 0">細節先到：八月起已知勒索病毒存在。「每日待辦」純文字檔置 NAS 主目錄，不設權限管制，過防火牆對外開放讀寫，IT 五人每小時更新當白板。12/08 白板異常。為什麼敢把檔案對外全開，可以問我。</p>
-<p style="margin:6px 0">架構：離線、驗互備、隔離、逐台確認，產線不停是硬約束。</p>
-<p style="margin:6px 0">證明：當年誤標 Crypt0L0cker，log 保存十年證明 CryptoWall 4.0，我自己修正。事實與推估分開寫。</p>
-<p style="margin:6px 0">處置：隔天根因報告，沒有跳過隔離驗證搶快。</p>
-<p style="margin:6px 0">戰損：一台觸發，波及 3 部門約 10G，損失一天，產線沒停。偵測慢了一夜，被動 canary 的極限就是隔日發現。</p>
+<p style="margin:6px 0"><strong>細節先到：</strong>八月起已知勒索病毒存在。「每日待辦」純文字檔置 NAS 主目錄，不設權限管制，過防火牆對外開放讀寫，IT 五人每小時更新當白板。12/08 白板異常。為什麼敢把檔案對外全開，可以問我。</p>
+<p style="margin:6px 0"><strong>架構：</strong>離線、驗互備、隔離、逐台確認，產線不停是硬約束。</p>
+<p style="margin:6px 0"><strong>證明：</strong>當年誤標 Crypt0L0cker，log 保存十年證明 CryptoWall 4.0，我自己修正。事實與推估分開寫。</p>
+<p style="margin:6px 0"><strong>處置：</strong>隔天根因報告，沒有跳過隔離驗證搶快。</p>
+<p style="margin:6px 0"><strong>戰損：</strong>一台觸發，波及 3 部門約 10G，損失一天，產線沒停。偵測慢了一夜，被動 canary 的極限就是隔日發現。</p>
 <div class="section-title">小鼠案｜2012–2020 無人全自動交易專案</div>
-<p style="margin:6px 0">細節先到：2012 全世界瘋馬雅末日，我只花半月薪 5 萬監控市場實驗，買資訊不買報酬。</p>
-<p style="margin:6px 0">架構：分艙封頂、外部盯部位、封存，人在海外系統照跑，無 hard stop-loss 是事實不修飾。</p>
-<p style="margin:6px 0">證明：1,427 trades（2013–2019）逐筆封存可查，原始紀錄在 GitHub。</p>
-<p style="margin:6px 0">處置：證明不了就停，門檻事先定。</p>
-<p style="margin:6px 0">戰損：2012 入金 5 萬、累計入金 41 萬、2019 峰值約 135 萬、2020-03-18 約 97% 回撤自動清算。</p>
+<p style="margin:6px 0"><strong>細節先到：</strong>2012 全世界瘋馬雅末日，我只花半月薪 5 萬監控市場實驗，買資訊不買報酬。</p>
+<p style="margin:6px 0"><strong>架構：</strong>分艙封頂、外部盯部位、封存，人在海外系統照跑，無 hard stop-loss 是事實不修飾。</p>
+<p style="margin:6px 0"><strong>證明：</strong>1,427 trades（2013–2019）逐筆封存可查，原始紀錄在 GitHub。</p>
+<p style="margin:6px 0"><strong>處置：</strong>證明不了就停，門檻事先定。</p>
+<p style="margin:6px 0"><strong>戰損：</strong>2012 入金 5 萬、累計入金 41 萬、2019 峰值約 135 萬、2020-03-18 約 97% 回撤自動清算。</p>
 <div class="section-title">AWS 案｜2020.05–08</div>
-<p style="margin:6px 0">細節先到：約 50 台 AWS 容量重調，監控看得到指標狀態，看不到業務正確性。</p>
-<p style="margin:6px 0">架構：新建 Region，批次線上轉移，我負責架構監控，Prometheus／Grafana。</p>
-<p style="margin:6px 0">證明：每批驗收判定不能由監控代替，作法面談說明；NDA 方法公開、原始資料不外帶。</p>
-<p style="margin:6px 0">處置：驗證通過才收尾，不跳批。</p>
-<p style="margin:6px 0">戰損：額度需求低於實體機規模、細節接案保密；殘留就是監控極限本身。</p>
+<p style="margin:6px 0"><strong>細節先到：</strong>約 50 台 AWS 容量重調，監控看得到指標狀態，看不到業務正確性。</p>
+<p style="margin:6px 0"><strong>架構：</strong>新建 Region，批次線上轉移，我負責架構監控，Prometheus／Grafana。</p>
+<p style="margin:6px 0"><strong>證明：</strong>每批驗收判定不能由監控代替，作法面談說明；NDA 方法公開、原始資料不外帶。</p>
+<p style="margin:6px 0"><strong>處置：</strong>驗證通過才收尾，不跳批。</p>
+<p style="margin:6px 0"><strong>戰損：</strong>額度需求低於實體機規模、細節接案保密；殘留就是監控極限本身。</p>
 <div class="section-title">證據鏈作法</div>
 <p style="margin:6px 0">合規稽核要的不是標準名稱，是文件、紀錄與現場對得起來。證據保全不等於證據公開。</p>
 <div class="section-title">時間軸</div>
@@ -161,29 +161,29 @@
 
 
 <div class="section-title">VMQ Case | 2016</div>
-<p style="margin:6px 0">Signal: VMs dropped network at random while hosts stayed healthy. On the same host, some VMs died and others lived. Survivors migrated across the cluster with no clear pattern.</p>
-<p style="margin:6px 0">Frame: No downtime window. We fixed the car while driving. Deployed sensors, collected everything, and filtered with Splunk.</p>
-<p style="margin:6px 0">Proof: Vendors blamed each other. I worked both Singapore and Shanghai lines at once, gathered exhaustive logs, and proved a Broadcom VMQ driver defect. The vendor reproduced it, admitted fault, and patched it. Overall capacity (~85%) was an estimate, not a measured metric.</p>
-<p style="margin:6px 0">Action: Patched and verified in batches. Service never stopped across ~200 racks (estimated) and 10 domains.</p>
-<p style="margin:6px 0">Cost: Batch rollouts took time. The board questioned me first. I presented the plan, cost-benefit method, and test results.</p>
+<p style="margin:6px 0"><strong>Signal:</strong> VMs dropped network at random while hosts stayed healthy. On the same host, some VMs died and others lived. Survivors migrated across the cluster with no clear pattern.</p>
+<p style="margin:6px 0"><strong>Frame:</strong> No downtime window. We fixed the car while driving. Deployed sensors, collected everything, and filtered with Splunk.</p>
+<p style="margin:6px 0"><strong>Proof:</strong> Vendors blamed each other. I worked both Singapore and Shanghai lines at once, gathered exhaustive logs, and proved a Broadcom VMQ driver defect. The vendor reproduced it, admitted fault, and patched it. Overall capacity (~85%) was an estimate, not a measured metric.</p>
+<p style="margin:6px 0"><strong>Action:</strong> Patched and verified in batches. Service never stopped across ~200 racks (estimated) and 10 domains.</p>
+<p style="margin:6px 0"><strong>Cost:</strong> Batch rollouts took time. The board questioned me first. I presented the plan, cost-benefit method, and test results.</p>
 <div class="section-title">Ransomware Case | 2015</div>
-<p style="margin:6px 0">Signal: I knew of ransomware threats since August. Placed a plain-text &quot;Daily To-Do&quot; file in the NAS root with no permissions, open for read/write through the firewall. Five IT staff updated it hourly as a whiteboard. On Dec 8, the file was encrypted. Ask me why I dared leave it open.</p>
-<p style="margin:6px 0">Frame: Take offline, verify backups, isolate, check machine by machine. Keeping the production line running was a hard rule.</p>
-<p style="margin:6px 0">Proof: Logged as Crypt0L0cker at the time. Kept the logs for ten years, re-checked, and self-corrected to CryptoWall 4.0. Facts and estimates stay separate.</p>
-<p style="margin:6px 0">Action: Delivered the root-cause report the next day. Never skipped isolation checks for speed.</p>
-<p style="margin:6px 0">Cost: One PC triggered it. Hit 3 departments (~10 GB). Lost one day of data; production never stopped. Detection lagged by one night—the built-in limit of a passive canary.</p>
+<p style="margin:6px 0"><strong>Signal:</strong> I knew of ransomware threats since August. Placed a plain-text &quot;Daily To-Do&quot; file in the NAS root with no permissions, open for read/write through the firewall. Five IT staff updated it hourly as a whiteboard. On Dec 8, the file was encrypted. Ask me why I dared leave it open.</p>
+<p style="margin:6px 0"><strong>Frame:</strong> Take offline, verify backups, isolate, check machine by machine. Keeping the production line running was a hard rule.</p>
+<p style="margin:6px 0"><strong>Proof:</strong> Logged as Crypt0L0cker at the time. Kept the logs for ten years, re-checked, and self-corrected to CryptoWall 4.0. Facts and estimates stay separate.</p>
+<p style="margin:6px 0"><strong>Action:</strong> Delivered the root-cause report the next day. Never skipped isolation checks for speed.</p>
+<p style="margin:6px 0"><strong>Cost:</strong> One PC triggered it. Hit 3 departments (~10 GB). Lost one day of data; production never stopped. Detection lagged by one night—the built-in limit of a passive canary.</p>
 <div class="section-title">Mouse Case | 2012–2020 Unattended Algo Trading</div>
-<p style="margin:6px 0">Signal: In 2012, the world chased the Mayan apocalypse. I put half a month&#x27;s pay (50K) into a live market experiment—buying data, not returns.</p>
-<p style="margin:6px 0">Frame: Ring-fenced capital, external position monitoring, full logs. Ran unattended while I worked overseas. No hard stop-loss—stated as fact, not excused.</p>
-<p style="margin:6px 0">Proof: 1,427 trades (2013–2019) logged line by line. Raw records are public on GitHub.</p>
-<p style="margin:6px 0">Action: Stopped when proof failed. Thresholds were set in advance.</p>
-<p style="margin:6px 0">Cost: 50K initial, 410K total in, ~1.35M peak (2019), ~97% drawdown and auto-liquidation on 2020-03-18.</p>
+<p style="margin:6px 0"><strong>Signal:</strong> In 2012, the world chased the Mayan apocalypse. I put half a month&#x27;s pay (50K) into a live market experiment—buying data, not returns.</p>
+<p style="margin:6px 0"><strong>Frame:</strong> Ring-fenced capital, external position monitoring, full logs. Ran unattended while I worked overseas. No hard stop-loss—stated as fact, not excused.</p>
+<p style="margin:6px 0"><strong>Proof:</strong> 1,427 trades (2013–2019) logged line by line. Raw records are public on GitHub.</p>
+<p style="margin:6px 0"><strong>Action:</strong> Stopped when proof failed. Thresholds were set in advance.</p>
+<p style="margin:6px 0"><strong>Cost:</strong> 50K initial, 410K total in, ~1.35M peak (2019), ~97% drawdown and auto-liquidation on 2020-03-18.</p>
 <div class="section-title">AWS Case | 2020.05–08</div>
-<p style="margin:6px 0">Signal: ~50 AWS instances resized and migrated. Monitoring shows system metrics, not business correctness.</p>
-<p style="margin:6px 0">Frame: Built new Regions for phased live migration. I owned the monitoring architecture (Prometheus / Grafana).</p>
-<p style="margin:6px 0">Proof: Monitoring cannot replace batch sign-off. Method shared in interviews; under NDA, structure is public, raw data stays behind.</p>
-<p style="margin:6px 0">Action: Closed each batch only after verification. No skipped steps.</p>
-<p style="margin:6px 0">Cost: Quota was lower than bare-metal scale; client details under NDA. Residual risk: the blind spot of monitoring itself.</p>
+<p style="margin:6px 0"><strong>Signal:</strong> ~50 AWS instances resized and migrated. Monitoring shows system metrics, not business correctness.</p>
+<p style="margin:6px 0"><strong>Frame:</strong> Built new Regions for phased live migration. I owned the monitoring architecture (Prometheus / Grafana).</p>
+<p style="margin:6px 0"><strong>Proof:</strong> Monitoring cannot replace batch sign-off. Method shared in interviews; under NDA, structure is public, raw data stays behind.</p>
+<p style="margin:6px 0"><strong>Action:</strong> Closed each batch only after verification. No skipped steps.</p>
+<p style="margin:6px 0"><strong>Cost:</strong> Quota was lower than bare-metal scale; client details under NDA. Residual risk: the blind spot of monitoring itself.</p>
 <div class="section-title">Evidence Chain</div>
 <p style="margin:6px 0">Compliance audits do not care about standard names. They care that documents, logs, and reality match. Preserving evidence is not publishing it.</p>
 <div class="section-title">Timeline</div>
@@ -214,5 +214,5 @@
     </footer>
 </div>
 
-<script>function toggleLang(){var z=document.getElementById("zh"),e=document.getElementById("en"),b=document.getElementById("langBtn"),tz=pz,te=pe,pz=document.getElementById("boxZh"),pe=document.getElementById("boxEn");if(z.style.display=="none"){z.style.display="";e.style.display="none";tz.style.display="";te.style.display="none";pz.style.display="";pe.style.display="none";b.textContent="EN"}else{z.style.display="none";e.style.display="";tz.style.display="none";te.style.display="";pz.style.display="none";pe.style.display="";b.textContent="中文"}}</script></body>
+<script>function toggleLang(){var z=document.getElementById("zh"),e=document.getElementById("en"),b=document.getElementById("langBtn"),bz=document.getElementById("boxZh"),be=document.getElementById("boxEn");if(z.style.display=="none"){z.style.display="";e.style.display="none";bz.style.display="";be.style.display="none";b.textContent="EN"}else{z.style.display="none";e.style.display="";bz.style.display="none";be.style.display="";b.textContent="中文"}}</script></body>
 </html>
