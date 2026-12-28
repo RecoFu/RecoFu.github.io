@@ -123,35 +123,35 @@
     </header>
 
     <!-- 💡 介面說明書 -->
-    <div class="protocol-section" id="boxZh"><p>我很少慌，因為事情就是會來，我透過很多細節能提早知道。問題來了，我自然建框架、立規矩，把因果與證據弄清楚並證明掉，然後才決定根治或放棄。</p><p>不遮掩，不誇大，不自卑，不自大；也許值得驕傲。而我也會很好奇——在那個當下、面對那個狀況，你會怎麼做？為什麼？</p><p>數字能假，摩擦滑價不能假。以下每段，證據在哪、弱點在哪，都寫明。</p></div><div class="protocol-section" id="boxEn" style="display:none"><p>I rarely panic. Trouble always comes, and details tell me early. When it hits, I build a frame, set rules, and prove the cause with evidence. Only then do I fix it at the root or walk away.</p><p>Nothing hidden. Nothing inflated. Neither self-effacing nor arrogant. Perhaps worth a quiet pride. And I am curious: in that moment, facing those facts, what would you have done? Why?</p><p>Numbers can be faked. Friction and slippage cannot. Below, every case states both the proof and the weakness.</p></div><!-- 📡 通訊埠 (Contact Ports) -->
+    <div class="protocol-section" id="boxZh"><p>其實越焦慮，事情越會來；我透過很多細節提早知道。問題來了，我自然建框架、立規矩，把因果與證據弄清楚並證明掉，然後才決定根治或放棄。</p><p>不遮掩，不誇大，不自卑，不自大；也許值得驕傲。而我也會很好奇——在那個當下、面對那個狀況，你會怎麼做？為什麼？</p><p>數字能假，摩擦滑價不能假。以下每段，證據在哪、弱點在哪，都寫明。</p></div><div class="protocol-section" id="boxEn" style="display:none"><p>In fact, the more anxious you are, the more trouble comes; details tell me early. When it hits, I build a frame, set rules, and prove the cause with evidence. Only then do I fix it at the root or walk away.</p><p>Nothing hidden. Nothing inflated. Neither self-effacing nor arrogant. Perhaps worth a quiet pride. And I am curious: in that moment, facing those facts, what would you have done? Why?</p><p>Numbers can be faked. Friction and slippage cannot. Below, every case states both the proof and the weakness.</p></div><!-- 📡 通訊埠 (Contact Ports) -->
     <!-- ⚔️ 十場實證紀錄 -->
     <div id="zh">
 
 
-<div class="section-title">VMQ 案｜2016</div>
-<p style="margin:6px 0"><strong>細節先到：</strong>VM 隨機斷網、host 正常、同 host 部分死亡部分存活，存活者在 cluster 內遷移湧動，無規律。</p>
-<p style="margin:6px 0"><strong>架構：</strong>無停機窗口，一邊開車一邊修車；什麼資料都收，用 Splunk 篩，感測器佈建。</p>
-<p style="margin:6px 0"><strong>證明：</strong>廠商推諉，新加坡上海雙線同時聯絡，窮盡收集自證 Broadcom VMQ 驅動缺陷，原廠重現承認更版。整體效能約 85% 是估計、無法統計，不寫量測值。</p>
-<p style="margin:6px 0"><strong>處置：</strong>逐批更新驗證，服務沒停，約兩百機櫃（估計）、10 domains。</p>
-<p style="margin:6px 0"><strong>戰損：</strong>逐批更換耗時，董事會第一時間質疑我，報告處置、經濟效益評估方法與測試結果。</p>
-<div class="section-title">勒索案｜2015</div>
-<p style="margin:6px 0"><strong>細節先到：</strong>八月起已知勒索病毒存在。「每日待辦」純文字檔置 NAS 主目錄，不設權限管制，過防火牆對外開放讀寫，IT 五人每小時更新當白板。12/08 白板異常。為什麼敢把檔案對外全開，可以問我。</p>
-<p style="margin:6px 0"><strong>架構：</strong>離線、驗互備、隔離、逐台確認，產線不停是硬約束。</p>
-<p style="margin:6px 0"><strong>證明：</strong>當年誤標 Crypt0L0cker，log 保存十年證明 CryptoWall 4.0，我自己修正。事實與推估分開寫。</p>
-<p style="margin:6px 0"><strong>處置：</strong>隔天根因報告，沒有跳過隔離驗證搶快。</p>
-<p style="margin:6px 0"><strong>戰損：</strong>一台觸發，波及 3 部門約 10G，損失一天，產線沒停。偵測慢了一夜，被動 canary 的極限就是隔日發現。</p>
-<div class="section-title">小鼠案｜2012–2020 無人全自動交易專案</div>
-<p style="margin:6px 0"><strong>細節先到：</strong>2012 全世界瘋馬雅末日，我只花半月薪 5 萬監控市場實驗，買資訊不買報酬。</p>
-<p style="margin:6px 0"><strong>架構：</strong>分艙封頂、外部盯部位、封存，人在海外系統照跑，無 hard stop-loss 是事實不修飾。</p>
-<p style="margin:6px 0"><strong>證明：</strong>1,427 trades（2013–2019）逐筆封存可查，原始紀錄在 <a href="https://github.com/RecoFu/mouse-account-verification" target="_blank"><strong>GitHub</strong></a>。2012 啟動、2013–2019 完整交易年度 1,427 筆、2020-03-18 清算，曆年九年。</p>
-<p style="margin:6px 0"><strong>處置：</strong>證明不了就停，門檻事先定。</p>
-<p style="margin:6px 0"><strong>戰損：</strong>2012 入金 5 萬、累計入金 41 萬、2019 峰值約 135 萬、2020-03-18 約 97% 回撤自動清算。</p>
 <div class="section-title">AWS 案｜2020.05–08</div>
 <p style="margin:6px 0"><strong>細節先到：</strong>約 50 台 AWS 容量重調，監控看得到指標狀態，看不到業務正確性。</p>
 <p style="margin:6px 0"><strong>架構：</strong>新建 Region，批次線上轉移，我負責架構監控，Prometheus／Grafana。</p>
 <p style="margin:6px 0"><strong>證明：</strong>每批驗收判定不能由監控代替，作法面談說明；NDA 方法公開、原始資料不外帶。</p>
 <p style="margin:6px 0"><strong>處置：</strong>驗證通過才收尾，不跳批。</p>
 <p style="margin:6px 0"><strong>戰損：</strong>額度需求低於實體機規模、細節接案保密；殘留就是監控極限本身。</p>
+<div class="section-title">小鼠案｜2012–2020 無人全自動交易專案</div>
+<p style="margin:6px 0"><strong>細節先到：</strong>2012 全世界瘋馬雅末日，我只花半月薪 5 萬監控市場實驗，買資訊不買報酬。</p>
+<p style="margin:6px 0"><strong>架構：</strong>分艙封頂、外部盯部位、封存，人在海外系統照跑，無 hard stop-loss 是事實不修飾。</p>
+<p style="margin:6px 0"><strong>證明：</strong>1,427 trades（2013–2019）逐筆封存可查，原始紀錄在 <a href="https://github.com/RecoFu/mouse-account-verification" target="_blank"><strong>GitHub</strong></a>。2012 啟動、2013–2019 完整交易年度 1,427 筆、2020-03-18 清算，曆年九年。</p>
+<p style="margin:6px 0"><strong>處置：</strong>證明不了就停，門檻事先定。</p>
+<p style="margin:6px 0"><strong>戰損：</strong>2012 入金 5 萬、累計入金 41 萬、2019 峰值約 135 萬、2020-03-18 約 97% 回撤自動清算。</p>
+<div class="section-title">勒索案｜2015</div>
+<p style="margin:6px 0"><strong>細節先到：</strong>八月起已知勒索病毒存在。「每日待辦」純文字檔置 NAS 主目錄，不設權限管制，過防火牆對外開放讀寫，IT 五人每小時更新當白板。12/08 白板異常。為什麼敢把檔案對外全開，可以問我。</p>
+<p style="margin:6px 0"><strong>架構：</strong>離線、驗互備、隔離、逐台確認，產線不停是硬約束。</p>
+<p style="margin:6px 0"><strong>證明：</strong>當年誤標 Crypt0L0cker，log 保存十年證明 CryptoWall 4.0，我自己修正。事實與推估分開寫。</p>
+<p style="margin:6px 0"><strong>處置：</strong>隔天根因報告，沒有跳過隔離驗證搶快。</p>
+<p style="margin:6px 0"><strong>戰損：</strong>一台觸發，波及 3 部門約 10G，損失一天，產線沒停。偵測慢了一夜，被動 canary 的極限就是隔日發現。</p>
+<div class="section-title">VMQ 案｜2016</div>
+<p style="margin:6px 0"><strong>細節先到：</strong>VM 隨機斷網、host 正常、同 host 部分死亡部分存活，存活者在 cluster 內遷移湧動，無規律。</p>
+<p style="margin:6px 0"><strong>架構：</strong>無停機窗口，一邊開車一邊修車；什麼資料都收，用 Splunk 篩，感測器佈建。</p>
+<p style="margin:6px 0"><strong>證明：</strong>廠商推諉，新加坡上海雙線同時聯絡，窮盡收集自證 Broadcom VMQ 驅動缺陷，原廠重現承認更版。整體效能約 85% 是估計、無法統計，不寫量測值。</p>
+<p style="margin:6px 0"><strong>處置：</strong>逐批更新驗證，服務沒停，約兩百機櫃（估計）、10 domains。</p>
+<p style="margin:6px 0"><strong>戰損：</strong>逐批更換耗時，董事會第一時間質疑我，報告處置、經濟效益評估方法與測試結果。</p>
 <div class="section-title">證據鏈作法</div>
 <p style="margin:6px 0">合規稽核要的不是標準名稱，是文件、紀錄與現場對得起來。證據保全不等於證據公開。</p>
 <div class="section-title">時間軸</div>
@@ -161,30 +161,30 @@
 </div><div id="en" style="display:none">
 
 
-<div class="section-title">VMQ Case | 2016</div>
-<p style="margin:6px 0"><strong>Signal:</strong> VMs dropped network at random while hosts stayed healthy. On the same host, some VMs died and others lived. Survivors migrated across the cluster with no clear pattern.</p>
-<p style="margin:6px 0"><strong>Frame:</strong> No downtime window. We fixed the car while driving. Deployed sensors, collected everything, and filtered with Splunk.</p>
-<p style="margin:6px 0"><strong>Proof:</strong> Vendors blamed each other. I worked both Singapore and Shanghai lines at once, gathered exhaustive logs, and proved a Broadcom VMQ driver defect. The vendor reproduced it, admitted fault, and patched it. Overall capacity (~85%) was an estimate, not a measured metric.</p>
-<p style="margin:6px 0"><strong>Action:</strong> Patched and verified in batches. Service never stopped across ~200 racks (estimated) and 10 domains.</p>
-<p style="margin:6px 0"><strong>Cost:</strong> Batch rollouts took time. The board questioned me first. I presented the plan, cost-benefit method, and test results.</p>
-<div class="section-title">Ransomware Case | 2015</div>
-<p style="margin:6px 0"><strong>Signal:</strong> I knew of ransomware threats since August. Placed a plain-text &quot;Daily To-Do&quot; file in the NAS root with no permissions, open for read/write through the firewall. Five IT staff updated it hourly as a whiteboard. On Dec 8, the file was encrypted. Ask me why I dared leave it open.</p>
-<p style="margin:6px 0"><strong>Frame:</strong> Take offline, verify backups, isolate, check machine by machine. Keeping the production line running was a hard rule.</p>
-<p style="margin:6px 0"><strong>Proof:</strong> Logged as Crypt0L0cker at the time. Kept the logs for ten years, re-checked, and self-corrected to CryptoWall 4.0. Facts and estimates stay separate.</p>
-<p style="margin:6px 0"><strong>Action:</strong> Delivered the root-cause report the next day. Never skipped isolation checks for speed.</p>
-<p style="margin:6px 0"><strong>Cost:</strong> One PC triggered it. Hit 3 departments (~10 GB). Lost one day of data; production never stopped. Detection lagged by one night—the built-in limit of a passive canary.</p>
-<div class="section-title">Mouse Case | 2012–2020 Unattended Algo Trading</div>
-<p style="margin:6px 0"><strong>Signal:</strong> In 2012, the world chased the Mayan apocalypse. I put half a month&#x27;s pay (50K) into a live market experiment—buying data, not returns.</p>
-<p style="margin:6px 0"><strong>Frame:</strong> Ring-fenced capital, external position monitoring, full logs. Ran unattended while I worked overseas. No hard stop-loss—stated as fact, not excused.</p>
-<p style="margin:6px 0"><strong>Proof:</strong> 1,427 trades (2013–2019) logged line by line. Raw records are public on <a href="https://github.com/RecoFu/mouse-account-verification" target="_blank"><strong>GitHub</strong></a>. Started 2012, 1,427 trades across full years 2013–2019, liquidated 2020-03-18. Nine calendar years.</p>
-<p style="margin:6px 0"><strong>Action:</strong> Stopped when proof failed. Thresholds were set in advance.</p>
-<p style="margin:6px 0"><strong>Cost:</strong> 50K initial, 410K total in, ~1.35M peak (2019), ~97% drawdown and auto-liquidation on 2020-03-18.</p>
 <div class="section-title">AWS Case | 2020.05–08</div>
 <p style="margin:6px 0"><strong>Signal:</strong> ~50 AWS instances resized and migrated. Monitoring shows system metrics, not business correctness.</p>
 <p style="margin:6px 0"><strong>Frame:</strong> Built new Regions for phased live migration. I owned the monitoring architecture (Prometheus / Grafana).</p>
 <p style="margin:6px 0"><strong>Proof:</strong> Monitoring cannot replace batch sign-off. Method shared in interviews; under NDA, structure is public, raw data stays behind.</p>
 <p style="margin:6px 0"><strong>Action:</strong> Closed each batch only after verification. No skipped steps.</p>
 <p style="margin:6px 0"><strong>Cost:</strong> Quota was lower than bare-metal scale; client details under NDA. Residual risk: the blind spot of monitoring itself.</p>
+<div class="section-title">Mouse Case | 2012–2020 Unattended Algo Trading</div>
+<p style="margin:6px 0"><strong>Signal:</strong> In 2012, the world chased the Mayan apocalypse. I put half a month&#x27;s pay (50K) into a live market experiment—buying data, not returns.</p>
+<p style="margin:6px 0"><strong>Frame:</strong> Ring-fenced capital, external position monitoring, full logs. Ran unattended while I worked overseas. No hard stop-loss—stated as fact, not excused.</p>
+<p style="margin:6px 0"><strong>Proof:</strong> 1,427 trades (2013–2019) logged line by line. Raw records are public on <a href="https://github.com/RecoFu/mouse-account-verification" target="_blank"><strong>GitHub</strong></a>. Started 2012, 1,427 trades across full years 2013–2019, liquidated 2020-03-18. Nine calendar years.</p>
+<p style="margin:6px 0"><strong>Action:</strong> Stopped when proof failed. Thresholds were set in advance.</p>
+<p style="margin:6px 0"><strong>Cost:</strong> 50K initial, 410K total in, ~1.35M peak (2019), ~97% drawdown and auto-liquidation on 2020-03-18.</p>
+<div class="section-title">Ransomware Case | 2015</div>
+<p style="margin:6px 0"><strong>Signal:</strong> I knew of ransomware threats since August. Placed a plain-text &quot;Daily To-Do&quot; file in the NAS root with no permissions, open for read/write through the firewall. Five IT staff updated it hourly as a whiteboard. On Dec 8, the file was encrypted. Ask me why I dared leave it open.</p>
+<p style="margin:6px 0"><strong>Frame:</strong> Take offline, verify backups, isolate, check machine by machine. Keeping the production line running was a hard rule.</p>
+<p style="margin:6px 0"><strong>Proof:</strong> Logged as Crypt0L0cker at the time. Kept the logs for ten years, re-checked, and self-corrected to CryptoWall 4.0. Facts and estimates stay separate.</p>
+<p style="margin:6px 0"><strong>Action:</strong> Delivered the root-cause report the next day. Never skipped isolation checks for speed.</p>
+<p style="margin:6px 0"><strong>Cost:</strong> One PC triggered it. Hit 3 departments (~10 GB). Lost one day of data; production never stopped. Detection lagged by one night—the built-in limit of a passive canary.</p>
+<div class="section-title">VMQ Case | 2016</div>
+<p style="margin:6px 0"><strong>Signal:</strong> VMs dropped network at random while hosts stayed healthy. On the same host, some VMs died and others lived. Survivors migrated across the cluster with no clear pattern.</p>
+<p style="margin:6px 0"><strong>Frame:</strong> No downtime window. We fixed the car while driving. Deployed sensors, collected everything, and filtered with Splunk.</p>
+<p style="margin:6px 0"><strong>Proof:</strong> Vendors blamed each other. I worked both Singapore and Shanghai lines at once, gathered exhaustive logs, and proved a Broadcom VMQ driver defect. The vendor reproduced it, admitted fault, and patched it. Overall capacity (~85%) was an estimate, not a measured metric.</p>
+<p style="margin:6px 0"><strong>Action:</strong> Patched and verified in batches. Service never stopped across ~200 racks (estimated) and 10 domains.</p>
+<p style="margin:6px 0"><strong>Cost:</strong> Batch rollouts took time. The board questioned me first. I presented the plan, cost-benefit method, and test results.</p>
 <div class="section-title">Evidence Chain</div>
 <p style="margin:6px 0">Compliance audits do not care about standard names. They care that documents, logs, and reality match. Preserving evidence is not publishing it.</p>
 <div class="section-title">Timeline</div>
@@ -209,6 +209,8 @@
         <p>Single Semantic Responsibility 八維拓撲：先定邊界，再映射關係，最後在現實驗證。原公司專案，現由個人維護。</p>
         </a>
     </div>
+<div style="margin:12px 0;font-size:16px">FB 粉專 <a href="https://www.facebook.com/reco.net" target="_blank">facebook.com/reco.net</a></div>
+
 
     <div class="section-title">服務方式</div><p>間歇性故障與證據鏈診斷、AI 代理／高風險系統上線前紅隊驗收（另設單一系統預檢）。<br>固定範圍報價，完整牌價與條件於初步對接時提供。LinkedIn 私訊或連結邀請，備註方案＋公司＋時程（勿附機密）。</p><div style="font-size:13px;color:#666;margin:24px 0 8px">SRE · Root Cause Analysis · Non-Disruptive Diagnosis · Evidence Preservation · ISO / PCI-DSS 合規證據鏈對齊 · 稽核現場整備 · Prometheus · Grafana · Splunk · Hyper-V · VMware · Linux</div><footer>RECO FU · 系統架構、故障診斷與稽核治理</footer>
 </div>
