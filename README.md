@@ -158,6 +158,19 @@ I work with teams who need verifiable explanations, not just dashboards:
 For full career history: see my [LinkedIn profile](https://www.linkedin.com/in/recofu) and 104 resume (Chinese).
 ---
 
+## 作品索引 (Portfolio Index)
+
+- VMQ 案｜2016：跨國百櫃級 Hyper-V，獨立監控網段涵蓋機櫃溫度，證明 Broadcom VMQ 驅動缺陷。https://recofu.github.io/resume-hook.html
+- 勒索案｜2015：產線沒停、資料沒丟，誤標十年後自修正 CryptoWall 4.0。同上鉤子頁。
+- 小鼠案｜2012–2020：無人全自動交易，逐筆可查。https://github.com/RecoFu/mouse-account-verification
+- AWS 案｜2020：監控看指標不看業務正確性，分批驗收。鉤子頁同上。
+- AI 代理與證據治理｜2024–2026：https://recofu.github.io/agent-evidence-audit.html
+- 海外廠交接｜PIH/DS/TY/CH：機房設計、基礎建設、稽核文件、交接盤點。https://www.cake.me/resumes/reco-fu
+- 數位鐵布衫：https://www.cake.me/portfolios/7265e7
+- ROFS-8：八層交辦溝通模板（v0.2 待本人確認定版）。https://github.com/RecoFu/ROFS-8
+- IaC Evidence Lab：自動布建證據實驗室。https://github.com/RecoFu/iac-evidence-lab
+
+
 ## Footer
 
 RECO FU | 40 Years of Uncompromising Integrity  
