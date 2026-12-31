@@ -28,7 +28,6 @@ Observe → Instrument → Measure → Falsify → Automate → Delegate
 - **1975**: Teardown. Hardware to observable components.
 - **1984**: FidoNet. Zero-infrastructure to sync protocol.
 - **2012-2020**: Unattended Trading. Market chaos to pre-declared circuit breakers. Survived 97% drawdown stress-test via logic reproducibility.
-- **2016-2018**: LF Corp NIC. Random failure to driver-timing conflict measurement.
 - **2023-2026**: Zero-Lawyer Proxy. Legal ambiguity to systematic evidence graphs across 5 proceedings.
 - **2024-2026**: AI Infra (`gguf_optimizer.py`). Subjective model selection to binary search + CDS scoring + decoy resolution.
 
@@ -60,25 +59,24 @@ Observe → Instrument → Measure → Falsify → Automate → Delegate
 
 ### 1. 2022–至今｜ChatGPT 整合與 AI 安全治理 · ChatGPT Expert
 
-- 自研 GDI 即時守護系統與安全 API 框架。  
 - 透過與數個 AI 高強度對練，校正非線性風險，確保大模型在企業環境的穩定運行。  
 
 ---
 
-### 2. 2021–2022｜柬埔寨 Pih Group MIS 副理 · MIS Sub-Manager
+### 2. 2021–2022｜柬埔寨 PIH MIS 副理 · MIS Sub-Manager
 
 - 在極端異地環境建置據點，從零建構工廠數據化與自動化架構。  
 
 ---
 
-### 3. 2017–2018｜LF Internet SRE 系統工程師 · SRE Specialist
+### 3. 2016｜LF Internet SRE 系統工程師 · SRE Specialist
 
 - 獨立診斷 Broadcom NIC VMQ 隨機故障。  
 - 部署測試 AWS、GCP、Azure、阿里雲混合架構，精通 Splunk 與 F5 Big-IP 流量治理。  
 
 ---
 
-### 4. 2015｜柬埔寨勒索病毒戰役 · Disaster Recovery
+### 4. 2015｜柬埔寨勒索病毒戰役
 
 - 工廠遭襲支付零贖金，救回生產命脈。  
 - 24 小時內交付 Root Cause 報告並重構防禦體系。  
@@ -87,8 +85,6 @@ Observe → Instrument → Measure → Falsify → Automate → Delegate
 
 ### 5. 2010–2014｜越南與泰國 MIS 建廠治理 · Regional IT Lead
 
-- 主導志強興業與 TY 集團跨國 IT 基礎設施建設。  
-- 在泰國政治動盪環境下維持機房穩定，平衡專業技術與地區政治風險。  
 
 ---
 
