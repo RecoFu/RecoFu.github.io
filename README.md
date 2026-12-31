@@ -69,7 +69,7 @@ Observe → Instrument → Measure → Falsify → Automate → Delegate
 
 ---
 
-### 3. 2016｜LF Internet SRE 系統工程師 · SRE Specialist
+### 3. 2016｜LF SRE 系統工程師 · SRE Specialist
 
 - 獨立診斷 Broadcom NIC VMQ 隨機故障。  
 - 部署測試 AWS、GCP、Azure、阿里雲混合架構，精通 Splunk 與 F5 Big-IP 流量治理。  
